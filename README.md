@@ -1,10 +1,18 @@
-# music-asset-pack
+<p align="center">
+  <img src="icon.png" width="128" alt="">
+</p>
 
-Asset pack for Moorhuhn Kart: Open Source Edition with the menu theme of the remake. Install it from the Asset Packs section of the Mods screen.
+<h1 align="center">Music Pack</h1>
 
-## Audio
+<p align="center">
+  The menu theme of <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>.
+</p>
 
-`main_theme.mp3` is normalized to -16 LUFS, matching the mods' per-song music target, with decoded peaks below 0 dBFS. The original sample rate, channels and decoded duration are preserved; playback gains remain unchanged.
+## Installation
+
+Open Mods in the game, choose Asset Packs, download Music Pack and choose Apply.
+
+To make your own pack, see [Asset packs](https://mhk-os.github.io/mhk-os/asset-packs/index.html).
 
 ## License
 
